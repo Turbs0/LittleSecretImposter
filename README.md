@@ -4,7 +4,7 @@ A pass-and-play party word game for iOS, Android and the web. Everyone gets the 
 
 **3+ players · one phone · 10–20 minutes · works offline**
 
-**Play it now:** https://piyush-talreja.github.io/imposter/ (pass-and-play in any phone browser, nothing to install).
+**Play it now:** https://turbs0.github.io/LittleSecretImposter/ (pass-and-play in any phone browser, nothing to install).
 
 ## Quick start
 
